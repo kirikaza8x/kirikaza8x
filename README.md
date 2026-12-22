@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/profile-header.svg" alt="Tan — Backend engineering, automation, and game tooling" width="100%" />
+  <img src="assets/profile-header.svg" alt="Fuse — Backend engineering, automation, and game tooling" width="100%" />
 </div>
 
 <div align="center">
