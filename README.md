@@ -74,7 +74,7 @@ Backend engineering is my main lane, but I also enjoy the creative side of softw
 </p>
 
 <div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=kirikaza8x&theme=tokyo-night&hide_border=true" alt="GitHub contribution activity graph" />
+  <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=kirikaza8x&theme=tokyo-night&hide_border=true" alt="GitHub contribution activity graph" />
 </div>
 
 ### Automation snapshot
