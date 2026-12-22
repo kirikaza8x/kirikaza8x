@@ -32,6 +32,14 @@ I enjoy building backend systems and practical automation that makes development
 
 ---
 
+## GitHub & Automation Snapshot
+
+<!-- PROFILE_STATS:START -->
+> Statistics will populate after the first workflow run. Add the optional `PROFILE_STATS_TOKEN` secret to include all repositories you own that the token can read; without it, the workflow safely reports this profile repository only.
+<!-- PROFILE_STATS:END -->
+
+---
+
 ## Automation & Engineering Workflows
 
 I like turning repetitive development work into predictable workflows:
