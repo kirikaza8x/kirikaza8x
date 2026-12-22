@@ -35,7 +35,19 @@ I enjoy building backend systems and practical automation that makes development
 ## GitHub & Automation Snapshot
 
 <!-- PROFILE_STATS:START -->
-> Statistics populate after the first workflow run. [Setup and permissions](docs/profile-analytics.md) · Optional `PROFILE_STATS_TOKEN` enables account-wide public + authorized private totals; without it, only this profile repository is counted.
+> **Coverage:** Current repository only (add PROFILE_STATS_TOKEN for account-wide stats) · **Window:** last 30 days · **Updated:** 2026-12-22 07:16 UTC
+
+| GitHub activity | Total |
+|:--|--:|
+| Repositories tracked | 1 (1 public / 0 private) |
+| Stars received | 0 |
+| Forks received | 0 |
+| GitHub Actions runs | 1 |
+| Successful runs | 0 |
+| Failed runs | 0 |
+| Cancelled runs | 0 |
+
+<sub>Aggregated totals only. Repository names and private project details are intentionally excluded.</sub>
 <!-- PROFILE_STATS:END -->
 
 ---
