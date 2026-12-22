@@ -51,7 +51,7 @@ async function getRecentWorkflowRuns(repo) {
   // Bound requests per repository while covering the most recent month.
   while (page <= 10) {
     const result = await get(
-      `/repos/${encodeURIComponent(repo.owner.login)}/${encodeURIComponent(repo.name)}/actions/runs?created=${encodeURIComponent(since.slice(0, 10) + "..*")}&per_page=100&page=${page}`
+      `/repos/${encodeURIComponent(repo.owner.login)}/${encodeURIComponent(repo.name)}/actions/runs?created=${encodeURIComponent(since + "..*")}&per_page=100&page=${page}`
     );
     const runs = result.workflow_runs || [];
     total += runs.length;
