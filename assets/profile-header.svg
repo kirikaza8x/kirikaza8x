@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
-  <title id="title">Tan — Backend Engineering and Creative Tooling</title>
+  <title id="title">Fuse — Backend Engineering and Creative Tooling</title>
   <desc id="desc">A dark, minimal terminal-inspired banner with abstract code, connected nodes, and pixel accents.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
@@ -32,7 +32,7 @@
     <circle cx="15" cy="17" r="3.5" fill="#7dd3fc"/>
     <circle cx="27" cy="17" r="3.5" fill="#a5b4fc"/>
     <circle cx="39" cy="17" r="3.5" fill="#c4b5fd"/>
-    <text x="0" y="112" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="66" font-weight="700" letter-spacing="-2">Tan</text>
+    <text x="0" y="112" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="66" font-weight="700" letter-spacing="-2">Fuse</text>
     <rect x="2" y="132" width="66" height="4" rx="2" fill="url(#accent)"/>
     <text x="0" y="174" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="23" letter-spacing=".4">Backend engineering · Automation · Game tooling</text>
     <text x="0" y="211" fill="#94a3b8" font-family="Consolas, monospace" font-size="15">build systems · connect ideas · make useful things</text>
