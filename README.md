@@ -5,7 +5,7 @@
 <div align="center">
   <a href="https://github.com/kirikaza8x"><img src="https://komarev.com/ghpvc/?username=kirikaza8x&style=flat-square&color=8b9cf6&label=PROFILE+VIEWS" alt="Profile views" /></a>
   <img src="https://img.shields.io/badge/focus-backend%20%26%20automation-8b9cf6?style=flat-square" alt="Focus: backend and automation" />
-  <img src="https://img.shields.io/badge/also-building-Unity%20games-7dd3fc?style=flat-square" alt="Also building Unity games" />
+  <img src="https://img.shields.io/badge/Also%20building-Unity%20games-7dd3fc?style=flat-square" alt="Also building Unity games" />
 </div>
 
 <br />
@@ -63,6 +63,18 @@ Backend engineering is my main lane, but I also enjoy the creative side of softw
 <div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=kirikaza8x&show_icons=true&hide_title=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
   <img height="165" src="https://streak-stats.demolab.com?user=kirikaza8x&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+</div>
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kirikaza8x&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages in public repositories" />
+</div>
+
+<p align="center">
+  <sub>Language charts reflect code in public repositories; they are not a measure of skill or experience.</sub>
+</p>
+
+<div align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=kirikaza8x&theme=tokyo-night&hide_border=true" alt="GitHub contribution activity graph" />
 </div>
 
 ### Automation snapshot
