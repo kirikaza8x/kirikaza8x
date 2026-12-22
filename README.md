@@ -35,7 +35,7 @@ I enjoy building backend systems and practical automation that makes development
 ## GitHub & Automation Snapshot
 
 <!-- PROFILE_STATS:START -->
-> Statistics will populate after the first workflow run. Add the optional `PROFILE_STATS_TOKEN` secret to include all repositories you own that the token can read; without it, the workflow safely reports this profile repository only.
+> Statistics populate after the first workflow run. [Setup and permissions](docs/profile-analytics.md) · Optional `PROFILE_STATS_TOKEN` enables account-wide public + authorized private totals; without it, only this profile repository is counted.
 <!-- PROFILE_STATS:END -->
 
 ---
